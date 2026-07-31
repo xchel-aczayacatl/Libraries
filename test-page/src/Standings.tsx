@@ -166,61 +166,61 @@ export function Standings() {
                     <TableBody>
                         {standingsWidget.teams.map(team => (
                             <TableRow key={team.teamId}>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'teamName'}>
                                     <Text variant='body' weight={500}>{team.teamName}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'playoffFlag'}>
                                     <Text variant='caption' weight={200}>{team.playoffFlag}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'gamesPlayed'}>
                                     <Text variant='caption' weight={200}>{team.gamesPlayed}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'wins'}>
                                     <Text variant='caption' weight={200}>{team.totalWins}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'losses'}>
                                     <Text variant='caption' weight={200}>{team.regularLosses}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'otLosses'}>
                                     <Text variant='caption' weight={200}>{team.otLosses}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'soLosses'}>
                                     <Text variant='caption' weight={200}>{team.soLosses}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'points'}>
                                     <Text variant='caption' weight={200}>{team.points}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'pointsPercentage'}>
                                     <Text variant='caption' weight={200}>{team.pointsPercentage}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'regularWins'}>
                                     <Text variant='caption' weight={200}>{team.regularWins}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'otWins'}>
                                     <Text variant='caption' weight={200}>{team.otWins}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'soWins'}>
                                     <Text variant='caption' weight={200}>{team.soWins}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'goalsFor'}>
                                     <Text variant='caption' weight={200}>{team.goalsFor}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'goalsAgainst'}>
                                     <Text variant='caption' weight={200}>{team.goalsAgainst}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'powerPlayPercentage'}>
                                     <Text variant='caption' weight={200}>{team.powerPlayPercentage}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'penaltyKillPercentage'}>
                                     <Text variant='caption' weight={200}>{team.penaltyKillPercentage}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'streak'}>
                                     <Text variant='caption' weight={200}>{team.teamStreak}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'past10Games'}>
                                     <Text variant='caption' weight={200}>{team.teamPast10Games}</Text>
                                 </TableCell>
-                                <TableCell align='center' padding='4px'>
+                                <TableCell align='center' padding='4px' columnId={'pim'}>
                                     <Text variant='caption' weight={200}>{team.teamPims}</Text>
                                 </TableCell>
                             </TableRow>
