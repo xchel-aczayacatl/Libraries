@@ -1,0 +1,140 @@
+/* ==========================================================================
+   Playoff Bracket Styles
+   ========================================================================== */
+
+.hui-bracket-container {
+  width: 100%;
+  overflow-x: auto;
+  padding: 0px;
+  font-family: var(--hui-font-family, system-ui, sans-serif);
+}
+
+.hui-bracket-track {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 0;
+  width: fit-content;
+  min-width: 100%;
+}
+
+.hui-bracket-column {
+  display: flex;
+  flex-direction: column;
+  min-width: 260px;
+  max-width: 320px;
+  flex: 1;
+}
+
+.hui-bracket-column-header {
+  text-align: center;
+  margin-bottom: 32px;
+  padding-bottom: 12px;
+  position: relative;
+}
+
+.hui-bracket-column-header-text {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--hui-primary-theme-color, #004d5a);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.hui-bracket-column-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--hui-alternative-theme-color, #d97706);
+}
+
+/* Matchup Cards */
+.hui-bracket-matchup-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 100%;
+  position: relative;
+}
+
+.hui-bracket-matchup-card {
+  background-color: #ffffff;
+  border-radius: var(--hui-radius-sm, 6px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 16px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.hui-bracket-matchup-header {
+  background-color: var(--hui-primary-theme-color, #006875);
+  color: #ffffff;
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hui-bracket-matchup-team {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: var(--hui-primary-text-color, #111827);
+  background-color: #ffffff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.hui-bracket-matchup-team:last-of-type {
+  border-bottom: none;
+}
+
+.hui-bracket-matchup-team-name {
+  flex: 1;
+  font-weight: 500;
+}
+
+.hui-bracket-matchup-footer {
+  background-color: #fafafa;
+  padding: 6px 12px;
+  text-align: right;
+  font-size: 11px;
+  color: var(--hui-tertiary-theme-color, #9ea1a6);
+  border-top: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+/* Connectors */
+.hui-bracket-connector-column {
+  width: 48px;
+  flex-shrink: 0;
+}
+
+.hui-bracket-connector-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  overflow: visible;
+}
+
+.hui-bracket-connector-path {
+  fill: none;
+  stroke: var(--hui-tertiary-theme-color, #9ea1a6);
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

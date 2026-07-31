@@ -1,0 +1,160 @@
+.hui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  font-family: var(--hui-font-family);
+  font-weight: 500;
+
+  border-radius: var(--hui-radius-md);
+  cursor: pointer;
+  border: none;
+
+  transition: background 150ms ease,
+              color 150ms ease,
+              border 150ms ease,
+              transform 100ms ease;
+}
+
+/* ========================= */
+/* Sizes */
+/* ========================= */
+
+.hui-button--sm {
+  height: 30px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+.hui-button--md {
+  height: 36px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+
+.hui-button--lg {
+  height: 44px;
+  padding: 0 20px;
+  font-size: 15px;
+}
+
+/* Icon only */
+
+.hui-button--icon-only.hui-button--sm {
+  width: 30px;
+  padding: 0;
+}
+
+.hui-button--icon-only.hui-button--md {
+  width: 36px;
+  padding: 0;
+}
+
+.hui-button--icon-only.hui-button--lg {
+  width: 44px;
+  padding: 0;
+}
+
+/* ========================= */
+/* Variants */
+/* ========================= */
+
+.hui-button--solid {
+  background: var(--hui-alternative-theme-color);
+  color: var(--hui-secondary-text-color);
+}
+
+.hui-button--solid:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+/* base */
+
+.hui-button--outline {
+  background: transparent;
+  border: 1px solid var(--hui-tertiary-theme-color);
+  color: var(--hui-primary-text-color);
+}
+
+/* hover */
+
+.hui-button--outline:hover:not(:disabled) {
+  background: var(--hui-tertiary-theme-color);
+}
+
+/* focus */
+
+.hui-button--outline:focus,
+.hui-button--outline:focus-visible,
+.hui-button--outline:active {
+  border-color: var(--hui-tertiary-theme-color);
+  color: var(--hui-primary-text-color);
+}
+
+.hui-button--outline:hover:not(:disabled) {
+  background: var(--hui-tertiary-theme-color);
+}
+
+.hui-button--ghost {
+  background: transparent;
+  color: var(--hui-primary-text-color);
+}
+
+.hui-button--ghost:hover:not(:disabled) {
+  background: var(--hui-tertiary-theme-color);
+}
+
+.hui-button--subtle {
+  background: var(--hui-tertiary-theme-color);
+  color: var(--hui-primary-text-color);
+}
+
+.hui-button--subtle:hover:not(:disabled) {
+  background: var(--hui-secondary-theme-color);
+}
+
+.hui-button--switch {
+  background: var(--hui-tertiary-theme-color);
+  color: var(--hui-primary-text-color);
+}
+
+.hui-button--switch:hover:not(:disabled) {
+  opacity: 0.8;
+}
+
+.hui-button--switch.hui-button--active {
+  background: var(--hui-primary-theme-color);
+  color: var(--hui-secondary-text-color);
+}
+
+/* ========================= */
+/* States */
+/* ========================= */
+
+.hui-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.hui-button:focus-visible {
+  outline: 2px solid var(--hui-primary-theme-color);
+  outline-offset: 2px;
+}
+
+/* Full width */
+
+.hui-button--full {
+  width: 100%;
+}
+
+/* Icon wrapper */
+
+.hui-button__icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.hui-button__label {
+  display: inline-block;
+}

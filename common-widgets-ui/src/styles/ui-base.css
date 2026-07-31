@@ -1,0 +1,98 @@
+/* ================================
+   Hockey UI Scoped Base Styles
+   ================================ */
+
+.hui-root {
+  box-sizing: border-box;
+  font-family: var(--hui-typography-fontFamily, system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.hui-root *,
+.hui-root *::before,
+.hui-root *::after {
+  box-sizing: inherit;
+}
+
+.hui-root img,
+.hui-root picture,
+.hui-root video,
+.hui-root canvas,
+.hui-root svg {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  line-height: 1.15 !important;
+}
+
+.hui-root table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.hui-root table th,
+.hui-root table td {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.table-striped tbody tr:nth-child(odd) td {
+  background-color: white;
+}
+
+.table-striped tbody tr:nth-child(odd) td[data-sticky="true"] {
+  background-color: white;
+}
+
+.table-striped tbody tr:nth-child(even) td {
+  background-color: var(--hui-strips-theme-color, #f9fafb);
+}
+
+.table-striped tbody tr:nth-child(even) td[data-sticky="true"] {
+  background-color: var(--hui-strips-theme-color, #f9fafb);
+}
+
+.table-unstriped tbody tr td {
+  background-color: white;
+}
+
+.table-striped tbody tr td[data-sticky="true"] {
+  background-color: white;
+}
+
+.hui-scrollbar-hidden {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.hui-scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideRight {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
